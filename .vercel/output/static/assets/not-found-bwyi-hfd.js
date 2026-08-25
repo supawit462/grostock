@@ -1,0 +1,1 @@
+function e(){throw Error(`Invariant failed`)}function t(e){return e?.isNotFound===!0}export{e as n,t};

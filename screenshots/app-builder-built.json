@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "ร้านใบ",
+      "hasCanvas": false,
+      "bodyTextLen": 185,
+      "bodyTextHash": "c301e726a967708f32cd26e61432aac86cd0d01b878483557a4dfc0a0f7b267f",
+      "bodyTextPrefix": "ร้านใบ ระบบขายหน้าร้าน สำหรับมือถือและคอมพิวเตอร์ เข้าสู่ระบบ สม",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "ร้านใบ",
+      "hasCanvas": false,
+      "bodyTextLen": 185,
+      "bodyTextHash": "c301e726a967708f32cd26e61432aac86cd0d01b878483557a4dfc0a0f7b267f",
+      "bodyTextPrefix": "ร้านใบ ระบบขายหน้าร้าน สำหรับมือถือและคอมพิวเตอร์ เข้าสู่ระบบ สม",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
